@@ -1,0 +1,14 @@
+{
+  "name": "yak-schedule-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "하루약 — 약·영양제 중복 성분·1일 상한·복용 간격·하루 복용 시간표를 계산하는 MCP 서버 (Streamable HTTP)",
+  "main": "server.mjs",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
